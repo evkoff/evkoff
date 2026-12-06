@@ -9,7 +9,17 @@ Product manager with 9 years in B2B and B2B2C SaaS: HealthTech, FinTech and eCom
 - **GEO / AEO for dataart.com.** The number of site pages that Bing AI cites per day tripled from July to September 2026. Cloudflare's agent-readiness check rates the site Agent-Native (Level 5). I own the plan for mcp.dataart.com, a public MCP server that gives AI assistants our case studies.
 - **Claude Code agent skills.** 20+ skills I built and use: a GEO service for client websites (free check, audit, fix list, client report), a monthly site report from search to enquiry, page reviews for SEO, GEO and conversion, a news radar and article drafts for the editorial team, and prospect research for Sales.
 - **Site analytics, experiments and compliance.** Defined the site team's KPIs and guardrails. Set up A/B testing from scratch and ran 10+ third-party integrations such as HubSpot and Microsoft Clarity. Chose and set up the Usercentrics consent platform on 3 sites for GDPR, UK GDPR and CPRA.
-- **Earlier products.** Raised lead-to-purchase conversion at HealthHero, a UK digital clinic, from 4% to 21%. Cut operating costs of a patient portal for a large US behavioral healthcare company by 28%.
+
+### Products I Built for Clients (DataArt and EPAM, 2016-2026)
+- **HealthHero**, a UK digital clinic. Launched a B2B2C portal for digital diagnostics and treatment. Raised lead-to-purchase conversion for diagnostics from 4% to 21%.
+- **A large US behavioral healthcare company.** Replaced several legacy portals with one B2B2C patient platform, cutting operating costs by 28%.
+- **METRO Markets**, a B2B wholesale marketplace. Built a tax-compliant invoicing module for the launch in Italy.
+- **A clinical trial recruitment company.** Raised trial enrollment by 14% with an eligibility algorithm built on data from previous trials.
+- **Bacardi.** Implemented a marketing operations platform, contributing to 2x customer orders.
+- **A US startup in scientific data search.** Delivered a visualization solution for a scientific data search SaaS used by 150+ research labs.
+- **A global biopharma company.** Led design and development of a drug discovery platform.
+
+Some client names are not disclosed under NDA.
 
 ### Open-Source Work
 
