@@ -21,9 +21,9 @@ Product manager with 9 years in B2B and B2B2C SaaS: HealthTech, FinTech and eCom
 - **[claude-code-harness-radar](https://github.com/evkoff/claude-code-harness-radar)**: reads Anthropic and Claude Code updates every week and proposes changes to your hooks, skills and CLAUDE.md, each tied to a real file. For Claude Code only, by design.
 - **[claude-code-memory-review](https://github.com/evkoff/claude-code-memory-review)**: weekly clean-up of Claude Code memory: finds duplicates, past dates and facts that repeat CLAUDE.md, then proposes keep, merge or delete. For Claude Code only, by design.
 
-**Other projects**
-- **[ai-output-auditor](https://github.com/evkoff/ai-output-auditor)**: checks whether an AI answer is supported by the source document; three methods compared on 300 human-labelled answers ([try it](https://huggingface.co/spaces/Evkoff/ai-output-auditor))
-- **[DI-Bootcamp-Stage1](https://github.com/evkoff/DI-Bootcamp-Stage1)**: about 70 assignments from a 24-week GenAI / ML bootcamp, from classification models to RAG and agents with MCP
+### LLM Evaluation and ML Projects
+- **[ai-output-auditor](https://github.com/evkoff/ai-output-auditor)**: detects hallucinations in LLM answers against the source document. Three methods compared on 300 human-labelled answers; an LLM judge wins with F1 0.81 ([try it](https://huggingface.co/spaces/Evkoff/ai-output-auditor))
+- **[genai-ml-bootcamp](https://github.com/evkoff/genai-ml-bootcamp)**: about 70 assignments from a 24-week GenAI / ML bootcamp, from classification models to BERT fine-tuning, RAG and LLM agents with MCP
 
 ### Core Stack
 `GEO / AEO` · `LLM evaluation` · `RAG` · `AI agents` · `Agent Skills` · `MCP` · `Claude Code` · `Python (pandas)` · `GA4` · `Google Search Console` · `Bing Webmaster` · `Google Tag Manager` · `HubSpot` · `Salesforce`
