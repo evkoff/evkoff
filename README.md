@@ -13,6 +13,7 @@ Product manager with 9 years in B2B and B2B2C SaaS: HealthTech, FinTech and eCom
 
 ### Open-Source Work
 - **[ai-tells](https://github.com/evkoff/ai-tells)**: Claude Code skill that finds signs of AI writing in a text and proposes plain fixes
+- **[harness-radar](https://github.com/evkoff/harness-radar)**: Claude Code skill that reads Anthropic and Claude Code updates every week and proposes changes to your hooks, skills and CLAUDE.md, each tied to a real file
 - **[ai-output-auditor](https://github.com/evkoff/ai-output-auditor)**: checks whether an AI answer is supported by the source document; three methods compared on 300 human-labelled answers ([try it](https://huggingface.co/spaces/Evkoff/ai-output-auditor))
 - **[DI-Bootcamp-Stage1](https://github.com/evkoff/DI-Bootcamp-Stage1)**: about 70 assignments from a 24-week GenAI / ML bootcamp, from classification models to RAG and agents with MCP
 - **[ktavyad](https://github.com/evkoff/ktavyad)**: AI translator for handwritten Hebrew
