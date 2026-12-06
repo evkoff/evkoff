@@ -12,14 +12,19 @@ Product manager with 9 years in B2B and B2B2C SaaS: HealthTech, FinTech and eCom
 - **Earlier products.** Raised lead-to-purchase conversion at HealthHero, a UK digital clinic, from 4% to 21%. Cut operating costs of the Carelon patient portal by 28%.
 
 ### Open-Source Work
-- **[ai-tells](https://github.com/evkoff/ai-tells)**: Claude Code skill that finds signs of AI writing in a text and proposes plain fixes
-- **[harness-radar](https://github.com/evkoff/harness-radar)**: Claude Code skill that reads Anthropic and Claude Code updates every week and proposes changes to your hooks, skills and CLAUDE.md, each tied to a real file
-- **[market-scan](https://github.com/evkoff/market-scan)**: Claude Code skill that finds new GEO, AEO and SEO skills, plugins and MCP servers every quarter and compares them with what you already have
-- **[gsc-prompt-queries](https://github.com/evkoff/gsc-prompt-queries)**: counts Google Search Console queries that read like prompts to an AI assistant, month by month; works as a Claude Code skill or from the terminal
-- **[memory-review](https://github.com/evkoff/memory-review)**: Claude Code skill for a weekly clean-up of Claude Code memory: finds duplicates, past dates and facts that repeat CLAUDE.md, then proposes keep, merge or delete
+
+**Agent skills.** They use the open Agent Skills format: a folder with a `SKILL.md` file. Built in Claude Code. ai-tells and gsc-prompt-queries are also tested in Antigravity CLI, which loads skills from `.agents/skills/` (Codex reads the same folder).
+
+- **[ai-tells](https://github.com/evkoff/ai-tells)**: finds signs of AI writing in a text and proposes plain fixes. Works in any agent that reads Agent Skills.
+- **[gsc-prompt-queries](https://github.com/evkoff/gsc-prompt-queries)**: counts Google Search Console queries that read like prompts to an AI assistant, month by month. Works in any agent that reads Agent Skills, or from the terminal with no agent at all.
+- **[market-scan](https://github.com/evkoff/market-scan)**: finds new GEO, AEO and SEO skills, plugins and MCP servers every quarter and compares them with what you already have. Built for Claude Code: its check of what you have reads Claude Code folders.
+- **[claude-code-harness-radar](https://github.com/evkoff/claude-code-harness-radar)**: reads Anthropic and Claude Code updates every week and proposes changes to your hooks, skills and CLAUDE.md, each tied to a real file. For Claude Code only, by design.
+- **[claude-code-memory-review](https://github.com/evkoff/claude-code-memory-review)**: weekly clean-up of Claude Code memory: finds duplicates, past dates and facts that repeat CLAUDE.md, then proposes keep, merge or delete. For Claude Code only, by design.
+
+**Other projects**
 - **[ai-output-auditor](https://github.com/evkoff/ai-output-auditor)**: checks whether an AI answer is supported by the source document; three methods compared on 300 human-labelled answers ([try it](https://huggingface.co/spaces/Evkoff/ai-output-auditor))
 - **[DI-Bootcamp-Stage1](https://github.com/evkoff/DI-Bootcamp-Stage1)**: about 70 assignments from a 24-week GenAI / ML bootcamp, from classification models to RAG and agents with MCP
 - **[ktavyad](https://github.com/evkoff/ktavyad)**: AI translator for handwritten Hebrew
 
 ### Core Stack
-`GEO / AEO` · `LLM evaluation` · `RAG` · `AI agents` · `MCP` · `Claude Code` · `Python (pandas)` · `GA4` · `Google Search Console` · `Bing Webmaster` · `Google Tag Manager` · `HubSpot` · `Salesforce`
+`GEO / AEO` · `LLM evaluation` · `RAG` · `AI agents` · `Agent Skills` · `MCP` · `Claude Code` · `Python (pandas)` · `GA4` · `Google Search Console` · `Bing Webmaster` · `Google Tag Manager` · `HubSpot` · `Salesforce`
