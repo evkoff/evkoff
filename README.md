@@ -16,6 +16,7 @@ Product manager with 9 years in B2B and B2B2C SaaS: HealthTech, FinTech and eCom
 - **[harness-radar](https://github.com/evkoff/harness-radar)**: Claude Code skill that reads Anthropic and Claude Code updates every week and proposes changes to your hooks, skills and CLAUDE.md, each tied to a real file
 - **[market-scan](https://github.com/evkoff/market-scan)**: Claude Code skill that finds new GEO, AEO and SEO skills, plugins and MCP servers every quarter and compares them with what you already have
 - **[gsc-prompt-queries](https://github.com/evkoff/gsc-prompt-queries)**: counts Google Search Console queries that read like prompts to an AI assistant, month by month; works as a Claude Code skill or from the terminal
+- **[memory-review](https://github.com/evkoff/memory-review)**: Claude Code skill for a weekly clean-up of Claude Code memory: finds duplicates, past dates and facts that repeat CLAUDE.md, then proposes keep, merge or delete
 - **[ai-output-auditor](https://github.com/evkoff/ai-output-auditor)**: checks whether an AI answer is supported by the source document; three methods compared on 300 human-labelled answers ([try it](https://huggingface.co/spaces/Evkoff/ai-output-auditor))
 - **[DI-Bootcamp-Stage1](https://github.com/evkoff/DI-Bootcamp-Stage1)**: about 70 assignments from a 24-week GenAI / ML bootcamp, from classification models to RAG and agents with MCP
 - **[ktavyad](https://github.com/evkoff/ktavyad)**: AI translator for handwritten Hebrew
