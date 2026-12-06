@@ -9,7 +9,7 @@ Product manager with 9 years in B2B and B2B2C SaaS: HealthTech, FinTech and eCom
 - **GEO / AEO for dataart.com.** Own the site's visibility in AI assistants. The number of site pages that Bing AI cites per day tripled from July to September 2026. Cloudflare's agent-readiness check rates the site Agent-Native (Level 5). I own the plan for mcp.dataart.com, a public MCP server that gives AI assistants our case studies.
 - **Claude Code agent skills.** 20+ skills in daily use: a GEO service for client websites (free check, audit, fix list, client report), a monthly site report from search to enquiry, page reviews for SEO, GEO and conversion, a news radar and article drafts for the editorial team, and prospect research for Sales.
 - **Site analytics, experiments and compliance.** Defined the site team's KPIs and guardrails. Set up A/B testing from scratch and ran 10+ third-party integrations such as HubSpot and Microsoft Clarity. Chose and set up the Usercentrics consent platform on 3 sites for GDPR, UK GDPR and CPRA.
-- **Earlier products.** Raised lead-to-purchase conversion at HealthHero, a UK digital clinic, from 4% to 21%. Cut operating costs of the Carelon patient portal by 28%.
+- **Earlier products.** Raised lead-to-purchase conversion at HealthHero, a UK digital clinic, from 4% to 21%. Cut operating costs of a patient portal for a large US behavioral healthcare company by 28%.
 
 ### Open-Source Work
 
