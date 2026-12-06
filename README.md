@@ -6,10 +6,10 @@ Tel Aviv, Israel · [LinkedIn](https://www.linkedin.com/in/evgeniya-kolesnikov)
 Product manager with 9 years in B2B and B2B2C SaaS: HealthTech, FinTech and eCommerce. At DataArt I own the GEO/AEO visibility of dataart.com. I build Claude Code agent skills for my product work and for the marketing, PR, editorial and Sales teams.
 
 ### What I Work On
-- **GEO / AEO for dataart.com.** Own the site's visibility in AI assistants. The number of site pages that Bing AI cites per day tripled from July to September 2026. Cloudflare's agent-readiness check rates the site Agent-Native (Level 5). I own the plan for mcp.dataart.com, a public MCP server that gives AI assistants our case studies.
-- **Claude Code agent skills.** 20+ skills in daily use: a GEO service for client websites (free check, audit, fix list, client report), a monthly site report from search to enquiry, page reviews for SEO, GEO and conversion, a news radar and article drafts for the editorial team, and prospect research for Sales.
+- **GEO / AEO for dataart.com.** The number of site pages that Bing AI cites per day tripled from July to September 2026. Cloudflare's agent-readiness check rates the site Agent-Native (Level 5). I own the plan for mcp.dataart.com, a public MCP server that gives AI assistants our case studies.
+- **Claude Code agent skills.** 20+ skills I built and use: a GEO service for client websites (free check, audit, fix list, client report), a monthly site report from search to enquiry, page reviews for SEO, GEO and conversion, a news radar and article drafts for the editorial team, and prospect research for Sales.
 - **Site analytics, experiments and compliance.** Defined the site team's KPIs and guardrails. Set up A/B testing from scratch and ran 10+ third-party integrations such as HubSpot and Microsoft Clarity. Chose and set up the Usercentrics consent platform on 3 sites for GDPR, UK GDPR and CPRA.
-- **Earlier products.** Raised lead-to-purchase conversion at HealthHero, a UK digital clinic, from 4% to 21%. Cut operating costs of the Carelon patient portal by 28%.
+- **Earlier products.** Raised lead-to-purchase conversion at HealthHero, a UK digital clinic, from 4% to 21%. Cut operating costs of a patient portal for a large US behavioral healthcare company by 28%.
 
 ### Open-Source Work
 
@@ -21,12 +21,12 @@ Product manager with 9 years in B2B and B2B2C SaaS: HealthTech, FinTech and eCom
 - **[gsc-ai-features](https://github.com/evkoff/gsc-ai-features)** (agent skill and command-line tool): reads the Google Search Console export of the generative AI features report and shows which pages appear in AI Overviews and other AI answers, by week, country and device. Refuses comparisons the data does not support.
 - **[geo-news-radar](https://github.com/evkoff/geo-news-radar)**: reads search engine and AI assistant release notes and industry blogs, keeps only news that changes what a website team should do, and writes one short card per change. Run it when you want.
 - **[seo-geo-tool-finder](https://github.com/evkoff/seo-geo-tool-finder)**: you list what your SEO, GEO or AEO work is missing (rank tracking, keyword volumes, AI citation tracking). When you run it, it finds new skills and MCP servers that cover those needs and skips the ones you already have installed. Built for Claude Code.
-- **[claude-code-harness-radar](https://github.com/evkoff/claude-code-harness-radar)**: reads Anthropic and Claude Code updates every week and proposes changes to your hooks, skills and CLAUDE.md, each tied to a real file. For Claude Code only, by design.
-- **[claude-code-memory-review](https://github.com/evkoff/claude-code-memory-review)**: weekly clean-up of Claude Code memory: finds duplicates, past dates and facts that repeat CLAUDE.md, then proposes keep, merge or delete. For Claude Code only, by design.
+- **[claude-code-harness-radar](https://github.com/evkoff/claude-code-harness-radar)**: reads Anthropic and Claude Code updates when you run it and proposes changes to your hooks, skills and CLAUDE.md, each tied to a real file. For Claude Code only, by design.
+- **[claude-code-memory-review](https://github.com/evkoff/claude-code-memory-review)**: clean-up of Claude Code memory: finds duplicates, past dates and facts that repeat CLAUDE.md, then proposes keep, merge or delete. For Claude Code only, by design.
 
-**Other projects**
-- **[ai-output-auditor](https://github.com/evkoff/ai-output-auditor)**: checks whether an AI answer is supported by the source document; three methods compared on 300 human-labelled answers ([try it](https://huggingface.co/spaces/Evkoff/ai-output-auditor))
-- **[DI-Bootcamp-Stage1](https://github.com/evkoff/DI-Bootcamp-Stage1)**: about 70 assignments from a 24-week GenAI / ML bootcamp, from classification models to RAG and agents with MCP
+### LLM Evaluation and ML Projects
+- **[ai-output-auditor](https://github.com/evkoff/ai-output-auditor)**: detects hallucinations in LLM answers against the source document. Three methods compared on 300 human-labelled answers; an LLM judge wins with F1 0.81 ([try it](https://huggingface.co/spaces/Evkoff/ai-output-auditor))
+- **[genai-ml-bootcamp](https://github.com/evkoff/genai-ml-bootcamp)**: about 70 assignments from a 24-week GenAI / ML bootcamp, from classification models to BERT fine-tuning, RAG and LLM agents with MCP
 
 ### Core Stack
 `GEO / AEO` · `LLM evaluation` · `RAG` · `AI agents` · `Agent Skills` · `MCP` · `Claude Code` · `Python (pandas)` · `GA4` · `Google Search Console` · `Bing Webmaster` · `Google Tag Manager` · `HubSpot` · `Salesforce`
