@@ -1,0 +1,21 @@
+# Hi, I'm Evgeniya Kolesnikov
+
+**Senior Product Manager | Web Analytics, AI Search (GEO/AEO) and Claude Code Automation**
+Tel Aviv, Israel · [LinkedIn](https://www.linkedin.com/in/evgeniya-kolesnikov)
+
+Product manager with 9 years in B2B and B2B2C SaaS: HealthTech, FinTech and eCommerce. At DataArt I own the GEO/AEO visibility of dataart.com. I build Claude Code agent skills for my product work and for the marketing and editorial teams.
+
+### What I Work On
+- **GEO / AEO for dataart.com.** Led the program that made the site readable for AI assistants. The number of site pages that Bing AI cites per day tripled from July to September 2026 (29 to 88).
+- **Claude Code agent skills.** A GEO audit framework for client websites, a monthly site report from search to enquiry, and in-depth page reviews for SEO and AI search.
+- **Site analytics and experiments.** Defined the site team's KPIs and guardrails. Set up A/B testing from scratch and ran 10+ third-party integrations such as HubSpot and Microsoft Clarity.
+- **Earlier products.** Raised lead-to-purchase conversion at HealthHero, a UK digital clinic, from 4% to 21%. Cut operating costs of the Carelon patient portal by 28%.
+
+### Open-Source Work
+- **[ai-tells](https://github.com/evkoff/ai-tells)**: Claude Code skill that finds signs of AI writing in a text and proposes plain fixes
+- **[ai-output-auditor](https://github.com/evkoff/ai-output-auditor)**: checks whether an AI answer is supported by the source document; three methods compared on 300 human-labelled answers ([try it](https://huggingface.co/spaces/Evkoff/ai-output-auditor))
+- **[DI-Bootcamp-Stage1](https://github.com/evkoff/DI-Bootcamp-Stage1)**: about 70 assignments from a 24-week GenAI / ML bootcamp, from classification models to RAG and agents with MCP
+- **[ktavyad](https://github.com/evkoff/ktavyad)**: AI translator for handwritten Hebrew
+
+### Core Stack
+`GEO / AEO` · `LLM evaluation` · `RAG` · `AI agents` · `MCP` · `Claude Code` · `Python (pandas)` · `GA4` · `Google Search Console` · `Bing Webmaster` · `Google Tag Manager` · `HubSpot` · `Salesforce`
