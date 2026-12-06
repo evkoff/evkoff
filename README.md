@@ -17,7 +17,7 @@ Product manager with 9 years in B2B and B2B2C SaaS: HealthTech, FinTech and eCom
 
 - **[ai-tells](https://github.com/evkoff/ai-tells)**: finds signs of AI writing in a text and proposes plain fixes. Works in any agent that reads Agent Skills.
 - **[gsc-prompt-queries](https://github.com/evkoff/gsc-prompt-queries)**: counts Google Search Console queries that read like prompts to an AI assistant, month by month. Works in any agent that reads Agent Skills, or from the terminal with no agent at all.
-- **[market-scan](https://github.com/evkoff/market-scan)**: finds new GEO, AEO and SEO skills, plugins and MCP servers every quarter and compares them with what you already have. Built for Claude Code: its check of what you have reads Claude Code folders.
+- **[market-scan](https://github.com/evkoff/market-scan)**: you list what your SEO, GEO or AEO work is missing (rank tracking, keyword volumes, AI citation tracking). When you run it, it finds new skills and MCP servers that cover those needs and skips the ones you already have installed. Built for Claude Code.
 - **[claude-code-harness-radar](https://github.com/evkoff/claude-code-harness-radar)**: reads Anthropic and Claude Code updates every week and proposes changes to your hooks, skills and CLAUDE.md, each tied to a real file. For Claude Code only, by design.
 - **[claude-code-memory-review](https://github.com/evkoff/claude-code-memory-review)**: weekly clean-up of Claude Code memory: finds duplicates, past dates and facts that repeat CLAUDE.md, then proposes keep, merge or delete. For Claude Code only, by design.
 
