@@ -1,31 +1,29 @@
 # Hi, I'm Evgeniya Kolesnikov
 
-**Senior Product Manager | Web Analytics, AI Search (GEO/AEO) and Claude Code Automation**
+**AI Product Manager | AI Search (GEO/AEO) and Claude Code Agent Skills**
 Tel Aviv, Israel · [LinkedIn](https://www.linkedin.com/in/evgeniya-kolesnikov)
 
-Product manager with 9 years in B2B and B2B2C SaaS: HealthTech, FinTech and eCommerce. At DataArt I own the GEO/AEO visibility of dataart.com. I build Claude Code agent skills for my product work and for the marketing and editorial teams.
+Product manager with 9 years in B2B and B2B2C SaaS: HealthTech, FinTech and eCommerce. At DataArt I own the GEO/AEO visibility of dataart.com. I build Claude Code agent skills for my product work and for the marketing, PR, editorial and Sales teams.
 
 ### What I Work On
-- **GEO / AEO for dataart.com.** Led the program that made the site readable for AI assistants. The number of site pages that Bing AI cites per day tripled from July to September 2026 (29 to 88).
-- **Claude Code agent skills.** A GEO audit framework for client websites, a monthly site report from search to enquiry, and in-depth page reviews for SEO and AI search.
-- **Site analytics and experiments.** Defined the site team's KPIs and guardrails. Set up A/B testing from scratch and ran 10+ third-party integrations such as HubSpot and Microsoft Clarity.
+- **GEO / AEO for dataart.com.** Own the site's visibility in AI assistants. The number of site pages that Bing AI cites per day tripled from July to September 2026. Cloudflare's agent-readiness check rates the site Agent-Native (Level 5). I own the plan for mcp.dataart.com, a public MCP server that gives AI assistants our case studies.
+- **Claude Code agent skills.** 20+ skills in daily use: a GEO service for client websites (free check, audit, fix list, client report), a monthly site report from search to enquiry, page reviews for SEO, GEO and conversion, a news radar and article drafts for the editorial team, and prospect research for Sales.
+- **Site analytics, experiments and compliance.** Defined the site team's KPIs and guardrails. Set up A/B testing from scratch and ran 10+ third-party integrations such as HubSpot and Microsoft Clarity. Chose and set up the Usercentrics consent platform on 3 sites for GDPR, UK GDPR and CPRA.
 - **Earlier products.** Raised lead-to-purchase conversion at HealthHero, a UK digital clinic, from 4% to 21%. Cut operating costs of the Carelon patient portal by 28%.
 
 ### Open-Source Work
 
-**Agent skills and tools.** The skills use the open Agent Skills format: a folder with a `SKILL.md` file. Built in Claude Code. ai-tells and gsc-prompt-queries are also tested in Antigravity CLI, which loads skills from `.agents/skills/` (Codex reads the same folder).
+**Agent skills.** They use the open Agent Skills format: a folder with a `SKILL.md` file. Built in Claude Code. ai-tells and gsc-prompt-queries are also tested in Antigravity CLI, which loads skills from `.agents/skills/` (Codex reads the same folder).
 
 - **[ai-tells](https://github.com/evkoff/ai-tells)**: finds signs of AI writing in a text and proposes plain fixes. Works in any agent that reads Agent Skills.
-- **[gsc-prompt-queries](https://github.com/evkoff/gsc-prompt-queries)** (agent skill and command-line tool): counts Google Search Console queries that read like prompts to an AI assistant, month by month. Works in any agent that reads Agent Skills, or from the terminal with no agent at all.
-- **[bing-ai-citations](https://github.com/evkoff/bing-ai-citations)** (agent skill and command-line tool): reads the Bing Webmaster Tools AI Performance exports and shows which pages of your site Bing's AI cites, under which queries, and how this changes over time.
-- **[seo-geo-tool-finder](https://github.com/evkoff/seo-geo-tool-finder)**: you list what your SEO, GEO or AEO work is missing (rank tracking, keyword volumes, AI citation tracking). When you run it, it finds new skills and MCP servers that cover those needs and skips the ones you already have installed. Built for Claude Code.
+- **[gsc-prompt-queries](https://github.com/evkoff/gsc-prompt-queries)**: counts Google Search Console queries that read like prompts to an AI assistant, month by month. Works in any agent that reads Agent Skills, or from the terminal with no agent at all.
+- **[market-scan](https://github.com/evkoff/market-scan)**: finds new GEO, AEO and SEO skills, plugins and MCP servers every quarter and compares them with what you already have. Built for Claude Code: its check of what you have reads Claude Code folders.
 - **[claude-code-harness-radar](https://github.com/evkoff/claude-code-harness-radar)**: reads Anthropic and Claude Code updates every week and proposes changes to your hooks, skills and CLAUDE.md, each tied to a real file. For Claude Code only, by design.
 - **[claude-code-memory-review](https://github.com/evkoff/claude-code-memory-review)**: weekly clean-up of Claude Code memory: finds duplicates, past dates and facts that repeat CLAUDE.md, then proposes keep, merge or delete. For Claude Code only, by design.
 
 **Other projects**
 - **[ai-output-auditor](https://github.com/evkoff/ai-output-auditor)**: checks whether an AI answer is supported by the source document; three methods compared on 300 human-labelled answers ([try it](https://huggingface.co/spaces/Evkoff/ai-output-auditor))
 - **[DI-Bootcamp-Stage1](https://github.com/evkoff/DI-Bootcamp-Stage1)**: about 70 assignments from a 24-week GenAI / ML bootcamp, from classification models to RAG and agents with MCP
-- **[ktavyad](https://github.com/evkoff/ktavyad)**: AI translator for handwritten Hebrew
 
 ### Core Stack
 `GEO / AEO` · `LLM evaluation` · `RAG` · `AI agents` · `Agent Skills` · `MCP` · `Claude Code` · `Python (pandas)` · `GA4` · `Google Search Console` · `Bing Webmaster` · `Google Tag Manager` · `HubSpot` · `Salesforce`
